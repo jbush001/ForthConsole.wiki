@@ -1,2 +1,1 @@
-
-[Word Reference](Word Reference)
+[[Word Reference]]
