@@ -1,1 +1,1 @@
-[Words](words.md)
+[Words](Words)
