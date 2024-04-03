@@ -28,6 +28,9 @@ Standard Words
 **begin** ( -- )  \
 Start of a loop
 
+**char** _value_ ( -- ) \
+Return the character code of the first letter of the first word.
+
 _predicate_ **until**  ( predicate -- ) \
 If predicate is true, branch back to the corresponding begin, otherwise fall through.
 
