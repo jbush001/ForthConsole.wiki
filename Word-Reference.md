@@ -20,8 +20,8 @@ Draw a text string at the given location
 **buttons** ( -- button ) \
 Returns a bitmask of the currently held buttons
 
-_frequency_ _duration_ **beep** ( freq dur -- ) \
-Makes a sound with the given frequency and duration (in milliseconds)
+_effectnum_ **sfx** ( n -- )
+Play sound effect _n_
 
 ----
 ## Standard Words
