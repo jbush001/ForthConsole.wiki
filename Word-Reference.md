@@ -11,7 +11,7 @@ Draws a line between two points in the current color.
 _x_ _y_ _w_ _h_ **draw_rect** ( x y w h ) \
 Fills a rectangle w x h pixels at location x y with the current color.
 
-_x_ _y_ _w_ _h_ _index_ **draw_sprite** ( x y w h index -- ) \
+_x_ _y_ _index_ _w_ _h_ _flipx_ _flipy_ **draw_sprite** ( x y w h index -- ) \
 Draws the sprite pointed to by the given index at location X and Y. The sprite will be sized W x H 8x8 blocks.
 
 _x_ _y_ _str_ **draw_text** ( x y str -- ) \
