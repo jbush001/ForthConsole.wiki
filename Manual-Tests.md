@@ -44,6 +44,43 @@
 
 ----
 
+1. Start an app 'pong.fth'
+1. Ensure there is a 'pause' button.
+1. Ensure the command area is grayed out.
+1. Ensure the app is running
+1. Press Pause.
+1. Ensure the button text changes to 'resume'
+1. Ensure the command input area is not grayed out.
+1. Ensure the app is not running
+1. Press the resume button 
+1. Ensure the button text changes to 'pause'
+1. Ensure the command area is grayed out.
+1. Ensure the app is running
 
+----
 
+1. Start an app 'pong.fth'
+1. Press Pause.
+1. Press reset
+1. Ensure the button text changes to 'pause'
+1. Ensure the command area is grayed out.
+1. Ensure the app is running
+
+------
+
+1. Start an app 'pong.fth'
+1. Ensure the app is running
+1. Select another app from the drop down
+1. Ensure the new app loads and starts running.
+
+-----
+
+1. Start an app 'pong.fth'
+1. Click the 'new' button
+1. Ensure the screen turns black
+1. Ensure the button text changes to 'resume'
+1. Ensure the command input area is not grayed out.
+1. Ensure the app is not running
+1. Click resume
+1. Ensure the app is running
 
