@@ -1,2 +1,2 @@
-[[Word Reference]]
+[[Word Reference]] \\
 [[Manual Tests]]
