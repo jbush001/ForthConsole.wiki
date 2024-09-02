@@ -84,3 +84,15 @@
 1. Click resume
 1. Ensure the app is running
 
+-----
+1. Restart
+1. Click the 'sprites' tab
+1. Click a color
+1. Click one of the squares in the editor area
+1. Ensure a star shows up 
+1. Try to close the window
+1. Ensure it pops up a dialog warning changes will be lost.
+1. Select close
+
+
+
